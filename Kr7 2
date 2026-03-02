@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+  int count = 0;
+  int x = 501;
+  cout << "The first 20 natural numbers that are divisible by 13 or 17 and greater than 500: " << endl;
+  while (count < 20)
+  {
+    if (x % 13 == 0 || x % 17 == 0)
+    {
+      cout << x << " ";
+      count++;
+    }
+    x++;
+  }
+}
